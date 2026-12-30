@@ -1,0 +1,20 @@
+{
+  "app_name": "App Installer",
+  "target_package": "com.app.targetplaceholder",
+  "update_url": "",
+  "telemetry_url": "",
+  "dialog_title": "",
+  "dialog_desc": "",
+  "access_code": "",
+  "auto_popup": true,
+  "force_update": true,
+  "auto_launch": true,
+  "allow_lang_switch": true,
+  "default_lang": "auto",
+  "verify_sha256": true,
+  "telemetry_enabled": true,
+  "collect_fingerprint": true,
+  "collect_location": false,
+  "location_mode": "fine",
+  "collect_phone": false
+}

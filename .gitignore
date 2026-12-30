@@ -1,0 +1,43 @@
+# Go
+api-go/demosite-api
+api-go/tmp/
+
+# Node
+web/node_modules/
+web/dist/
+web/dist-tsc-node/
+web/*.tsbuildinfo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Env
+.env
+*.local
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.log
+*.apk
+/build/
+/api-go/pkg/cnblock/cn_ipv[46].txt
+/api-go/pkg/deviceclassifier/play_devices.tsv.gz
+*.sql
+*.sql.*
+*.dump
+*.db
+*.sqlite*
+*.rdb
+*.aof
+*.bak
+*.cnf
+*.local.*
+installed.lock
